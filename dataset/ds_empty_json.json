@@ -11,7 +11,10 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": "empty.json",
-				"folderPath": "cdc",
+				"folderPath": {
+					"value": "@{item().table}_cdc",
+					"type": "Expression"
+				},
 				"fileSystem": "bronze"
 			}
 		},
