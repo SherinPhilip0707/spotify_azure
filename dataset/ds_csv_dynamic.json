@@ -6,13 +6,13 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"p_container": {
+			"container": {
 				"type": "string"
 			},
-			"p_folder": {
+			"folder": {
 				"type": "string"
 			},
-			"p_files": {
+			"files": {
 				"type": "string"
 			}
 		},
@@ -22,15 +22,15 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": {
-					"value": "@dataset().p_files",
+					"value": "@dataset().files",
 					"type": "Expression"
 				},
 				"folderPath": {
-					"value": "@dataset().p_folder",
+					"value": "@dataset().folder",
 					"type": "Expression"
 				},
 				"fileSystem": {
-					"value": "@dataset().p_container",
+					"value": "@dataset().container",
 					"type": "Expression"
 				}
 			},
