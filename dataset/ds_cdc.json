@@ -11,8 +11,8 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": "cdc.json",
-				"folderPath": "monitor",
-				"fileSystem": "source"
+				"folderPath": "cdc",
+				"fileSystem": "bronze"
 			}
 		},
 		"schema": {}
