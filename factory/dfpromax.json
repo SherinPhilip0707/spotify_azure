@@ -1,0 +1,16 @@
+{
+	"name": "dfpromax",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9eab0fae-6b55-4292-87ae-25374cbaf814",
+		"tenantId": "5ddd009e-c3f0-4f48-b9b5-ec8b4e2dafae"
+	}
+}
